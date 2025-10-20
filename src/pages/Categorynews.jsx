@@ -14,7 +14,7 @@ const Categorynews = () => {
       return;
     } else if (id == "1") {
       const fiftreddata = data.filter((news) => news.others.is_today_pick == true);
-      console.log(fiftreddata);
+      // console.log(fiftreddata);
       setcatagorynews(fiftreddata);
     } else {
       const fiftreddata = data.filter((news) => news.category_id == id);

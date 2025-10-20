@@ -5,7 +5,7 @@ const Header = () => {
     return (
         <div className='flex justify-center flex-col items-center gap-3 py-10'  >
             <img className='w-[500px]' src={logo} alt="" />
-            <p className='text-accent'>Journalism Without Fear or Favour</p>
+            <p className='text-accent'>Bnagladeshi Journalism Without Fear or Favour</p>
             
             <p className='font-bold text-accent'>{format(new Date(), "EEEE, MMMM dd, yyyy") }</p>
           

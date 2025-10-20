@@ -1,12 +1,14 @@
 import React from 'react';
-import { Outlet } from 'react-router';
+import { Outlet, useNavigation } from 'react-router';
 import Header from '../componanats/Header';
 import Latest from '../componanats/Latest';
 import Navbar from '../componanats/Navbar';
 import Leftaside from '../componanats/homelayout/leftaside';
 import RightAside from '../componanats/homelayout/RightAside';
+import Loading from '../componanats/Loading';
 
 const Mainlayout = () => {
+    const {state} =useNavigation()
     return (
         <div>
             <header>
@@ -23,7 +25,7 @@ const Mainlayout = () => {
                 <Leftaside></Leftaside>
                </section>
                 <section className='main col-span-6 '>
-                    <Outlet></Outlet>
+                   {state=='loading'? <Loading></Loading>: <Outlet></Outlet>} 
                 </section>
                <section className='col-span-3 sticky top-10 h-fit'>
                 <RightAside></RightAside>

@@ -1,9 +1,11 @@
 import React from 'react';
 import { FaStar } from 'react-icons/fa';
+import { Link } from 'react-router';
 
 const Categorycard = ({news}) => {
 
     const {
+      id,
     title,
     rating,
     total_view,
@@ -52,7 +54,7 @@ const Categorycard = ({news}) => {
 
         {/* Read More Button */}
         <div className="mt-4 flex justify-between">
-          <a href="#" className="text-blue-500 hover:underline text-sm">Read More</a>
+          <Link to={`/newsdetails/${id}`} href="#" className="text-blue-500 hover:underline text-sm">Read More</Link>
 
            <div className="text-sm text-gray-500">{total_view} views</div>
         </div>
